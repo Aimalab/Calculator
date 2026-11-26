@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+public class Divider implements ICalculator {
 
-public class Divider {
+    @Override
+    public int calculate (int a, int b) {
+        return a/b;
+    }
+
 }
+

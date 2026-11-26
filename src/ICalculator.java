@@ -1,4 +1,5 @@
-package PACKAGE_NAME;
-
 public interface ICalculator {
+
+    int calculate(int a, int b);
+
 }
